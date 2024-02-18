@@ -174,7 +174,7 @@ cmake -DGENERATE_DOCS=ON ..
 make doxygen
 ```
 
-### Dependencies
+## Dependencies
 
 For the most up-to-date list of dependencies, please reference
 [environment.yml](https://github.com/universal-automata/liblevenshtein-cpp/blob/master/environment.yml).
