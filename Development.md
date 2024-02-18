@@ -1,5 +1,3 @@
-# Development
-
 ## Initialization
 
 To ease dependency management during development,
