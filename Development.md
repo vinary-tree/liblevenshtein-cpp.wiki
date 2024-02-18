@@ -155,6 +155,25 @@ be useful if you need to compute edit distances among individual pairs of terms.
 ./test/test-liblevenshtein
 ```
 
+## Generating Documentation
+
+Documentation is generated with Doxygen. To generate the docs, you must pass
+`-DGENERATE_DOCS=ON` to cmake, followed by `make doxygen`:
+
+```shell
+# Create and activate the necessary environment
+mamba env create --force -f environment-docs.yml
+conda activate ll-cpp-docs
+
+# Configure CMake
+mkdir build
+cd build
+cmake -DGENERATE_DOCS=ON ..
+
+# Generate the docs and write them to $PWD/doxygen/html/
+make doxygen
+```
+
 ### Dependencies
 
 For the most up-to-date list of dependencies, please reference
